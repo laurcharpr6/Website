@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse photographs of emperor penguins in their Antarctic home.">
+  <title>Gallery | Emperor Penguins</title>
+  <link rel="preconnect" href="https://upload.wikimedia.org">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Emperor Penguin Field Guide home"><span class="brand-mark" aria-hidden="true">✦</span> Icebound<span> / Field notes</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="habitat.html">Life &amp; habitat</a>
+      <a aria-current="page" href="gallery.html">Gallery</a>
+      <a href="donate.html">Donate</a>
+      <a href="facts.html">Quick facts</a>
+    </nav>
+    <form class="site-search" role="search">
+      <label class="sr-only" for="site-search">Search the field guide</label>
+      <input id="site-search" type="search" placeholder="Search the guide…" autocomplete="off">
+      <button type="submit" aria-label="Search">⌕</button>
+      <div class="search-results" aria-live="polite"></div>
+    </form>
+  </header>
+
+  <main id="main">
+    <section class="page-hero page-hero-gallery">
+      <p class="eyebrow"><span class="eyebrow-line"></span> 02 / Through the lens</p>
+      <h1>Postcards from<br><em>the south.</em></h1>
+      <p>A few glimpses of life on the ice. Select a photograph to take a closer look.</p>
+    </section>
+
+    <section class="section-wrap gallery-section">
+      <div class="gallery-heading"><div class="section-kicker">ANTARCTIC FIELD NOTES</div><p>Tap or click any image to open the gallery. Use the arrows to browse.</p></div>
+      <div class="gallery-grid">
+        <button class="gallery-item gallery-item-tall" type="button" data-gallery-index="0" aria-label="View emperor penguins in a blizzard">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Aptenodytes_forsteri_-Antarctica_-blzzard-8.jpg" alt="Emperor penguins gathered in a snowy Antarctic blizzard">
+          <span>01 <i>In the winter wind</i></span>
+        </button>
+        <button class="gallery-item" type="button" data-gallery-index="1" aria-label="View an emperor penguin swimming">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Aptenodytes_forsteri_-_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9_%D0%9B%D0%BE%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2_-_465113420.jpeg/960px-Aptenodytes_forsteri_-_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9_%D0%9B%D0%BE%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2_-_465113420.jpeg" alt="Emperor penguin standing against a snowy Antarctic background">
+          <span>02 <i>Ready for the sea</i></span>
+        </button>
+        <button class="gallery-item" type="button" data-gallery-index="2" aria-label="View emperor penguins with a juvenile">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Aptenodytes_forsteri_-Snow_Hill_Island%2C_Antarctica_-adults_and_juvenile-8.jpg" alt="Adult emperor penguins beside a juvenile on the ice">
+          <span>03 <i>Growing up on ice</i></span>
+        </button>
+        <button class="gallery-item gallery-item-wide" type="button" data-gallery-index="3" aria-label="View an emperor penguin parent with two chicks">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Emperor_penguin_2_chicks_and_a_parent.jpg/960px-Emperor_penguin_2_chicks_and_a_parent.jpg" alt="An emperor penguin parent standing with two fluffy chicks">
+          <span>04 <i>A new generation</i></span>
+        </button>
+      </div>
+      <p class="gallery-hint">Photographs hosted by Wikimedia Commons. Full credits and licenses are listed on the <a href="facts.html#credits">sources page</a>.</p>
+    </section>
+
+    <dialog class="lightbox" aria-label="Image gallery">
+      <button class="lightbox-close" type="button" aria-label="Close gallery">×</button>
+      <button class="lightbox-arrow lightbox-prev" type="button" aria-label="Previous image">←</button>
+      <figure>
+        <img class="lightbox-image" src="" alt="">
+        <figcaption><span class="lightbox-caption"></span><span class="lightbox-count"></span></figcaption>
+      </figure>
+      <button class="lightbox-arrow lightbox-next" type="button" aria-label="Next image">→</button>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html">Icebound<span> / Field notes</span></a>
+    <p>A little field guide to one extraordinary penguin.</p>
+    <div class="footer-links"><a href="habitat.html">Life &amp; habitat</a><a href="gallery.html">Gallery</a><a href="donate.html">Donate</a><a href="facts.html#sources">Sources</a></div>
+    <small>Made for curious minds · Images credited on the gallery and facts pages</small>
+  </footer>
+</body>
+</html>
