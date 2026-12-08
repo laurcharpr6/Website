@@ -3,7 +3,8 @@ const searchPages = [
   { title: "Life & habitat", href: "habitat.html", words: "life habitat antarctica sea ice winter breeding egg chick huddle feathers blubber adaptation food" },
   { title: "Gallery", href: "gallery.html", words: "gallery photographs photos images colony juvenile swimming penguins ice" },
   { title: "Donate & conservation", href: "donate.html", words: "donate donation donations support conservation help protect charity adoption ocean wildlife" },
-  { title: "Quick facts & sources", href: "facts.html", words: "facts size height weight diet fish squid krill dive conservation status sources credits" }
+  { title: "Quick facts", href: "facts.html", words: "facts size height weight diet fish squid krill dive conservation status" },
+  { title: "Sources", href: "sources.html", words: "sources references research credits licenses photo images citations" }
 ];
 
 document.querySelectorAll(".site-search").forEach((form) => {
