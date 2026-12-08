@@ -5,6 +5,7 @@ const searchPages = [
   { title: "Donate & conservation", href: "donate.html", words: "donate donation donations support conservation help protect charity adoption ocean wildlife" },
   { title: "Quick facts", href: "facts.html", words: "facts size height weight diet fish squid krill dive conservation status" },
   { title: "Sources", href: "sources.html", words: "sources references research credits licenses photo images citations" }
+  ,{ title: "Penguin Game", href: "game.html", words: "game play snake penguin fish squid krill score" }
 ];
 
 document.querySelectorAll(".site-search").forEach((form) => {

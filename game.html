@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Play Penguin Snack Run, a penguin-themed Snake game with fish, squid, and krill.">
+  <title>Penguin Game | Emperor Penguins</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Emperor Penguin Field Guide home"><span class="brand-mark" aria-hidden="true">✦</span> Icebound<span> / Field notes</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="habitat.html">Life &amp; habitat</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="donate.html">Donate</a>
+      <a href="facts.html">Quick facts</a>
+      <a href="sources.html">Sources</a>
+      <a aria-current="page" href="game.html">Penguin Game</a>
+    </nav>
+    <form class="site-search" role="search">
+      <label class="sr-only" for="site-search">Search the field guide</label>
+      <input id="site-search" type="search" placeholder="Search the guide…" autocomplete="off">
+      <button type="submit" aria-label="Search">⌕</button>
+      <div class="search-results" aria-live="polite"></div>
+    </form>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <p class="eyebrow"><span class="eyebrow-line"></span> 06 / Play in the south</p>
+      <h1>Penguin<br><em>snack run.</em></h1>
+      <p>Guide an emperor penguin across the ice and collect its favorite Antarctic foods.</p>
+    </section>
+
+    <section class="section-wrap game-section">
+      <div class="game-toolbar">
+        <h2>Catch<br><em>a meal.</em></h2>
+        <div class="game-scores" aria-live="polite">
+          <div class="score-card"><span>Score</span><strong id="game-score">0</strong></div>
+          <div class="score-card"><span>Best</span><strong id="game-best">0</strong></div>
+        </div>
+      </div>
+
+      <div class="game-shell">
+        <canvas class="game-canvas" id="penguin-game" width="600" height="600" aria-label="Penguin Snake game. Use arrow keys or W A S D to move." tabindex="0"></canvas>
+        <div class="game-overlay" id="game-overlay">
+          <h3 id="game-overlay-title">Ready to fish?</h3>
+          <p id="game-overlay-text">Use the arrow keys, W A S D, or swipe to move.</p>
+          <button id="game-start" type="button">Start game</button>
+        </div>
+      </div>
+
+      <div class="game-controls" aria-label="Game controls">
+        <button class="game-up" type="button" data-direction="up" aria-label="Move up">↑</button>
+        <button class="game-left" type="button" data-direction="left" aria-label="Move left">←</button>
+        <button class="game-down" type="button" data-direction="down" aria-label="Move down">↓</button>
+        <button class="game-right" type="button" data-direction="right" aria-label="Move right">→</button>
+      </div>
+      <p class="game-note">Collect fish, squid, and krill. Avoid the ice edge and your trail.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html">Icebound<span> / Field notes</span></a>
+    <p>A little field guide to one extraordinary penguin.</p>
+    <div class="footer-links"><a href="habitat.html">Life &amp; habitat</a><a href="gallery.html">Gallery</a><a href="donate.html">Donate</a><a href="sources.html">Sources</a><a href="game.html">Penguin Game</a></div>
+    <small>Made for curious minds · Play fair, protect the ice</small>
+  </footer>
+</body>
+</html>
