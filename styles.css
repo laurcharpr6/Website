@@ -196,6 +196,7 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
 .game-overlay[hidden] { display: none; }
 .game-overlay h3 { margin: 0 0 5px; font: 500 30px var(--serif); }
 .game-overlay p { margin: 0 0 15px; color: #f3dde5; font-size: 14px; }
+.game-overlay .donation-link { margin: 0 0 15px; color: #ffd1e1; }
 .game-overlay button { padding: 9px 17px; border: 0; color: var(--rose-dark); background: white; font-weight: 700; cursor: pointer; }
 .game-controls { display: grid; grid-template-columns: repeat(3, 52px); grid-template-rows: repeat(2, 52px); justify-content: center; gap: 7px; margin-top: 18px; }
 .game-controls button { border: 1px solid var(--line); border-radius: 50%; color: var(--rose-dark); background: white; font-size: 20px; font-weight: 700; cursor: pointer; }

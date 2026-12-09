@@ -7,6 +7,7 @@ if (canvas) {
   const overlay = document.querySelector("#game-overlay");
   const overlayTitle = document.querySelector("#game-overlay-title");
   const overlayText = document.querySelector("#game-overlay-text");
+  const donationLink = document.querySelector("#game-donation-link");
   const startButton = document.querySelector("#game-start");
 
   const gridSize = 20;
@@ -149,8 +150,9 @@ if (canvas) {
     running = false;
     window.clearInterval(gameTimer);
     gameTimer = null;
-    overlayTitle.textContent = "The trail got tangled";
-    overlayText.textContent = `You caught ${score} snack${score === 1 ? "" : "s"}.`;
+    overlayTitle.textContent = "Uh Oh";
+    overlayText.textContent = "Your tail got caught, help your fellow penguins by checking out our donations page.";
+    donationLink.hidden = false;
     startButton.textContent = "Play again";
     overlay.hidden = false;
   };
@@ -193,6 +195,7 @@ if (canvas) {
     window.clearInterval(gameTimer);
     resetGame();
     running = true;
+    donationLink.hidden = true;
     overlay.hidden = true;
     draw();
     gameTimer = window.setInterval(tick, 145);
